@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denish Sonani — Owner's Representative × Applied AI</title>
+<meta name="description" content="Denish Sonani: owner's-representative construction program leadership, sharpened by applied AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Archivo:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#060504;
+  --sandstone:#c9a96a;
+  --gold:#e8c883;
+  --gold-bright:#f5dfa5;
+  --bronze:#8a6b35;
+  --bone:#e9e2d4;
+  --caption:#9c9484;
+  --hairline:rgba(201,169,106,.22);
+  --serif:'Marcellus', Georgia, 'Times New Roman', serif;
+  --sans:'Archivo', 'Helvetica Neue', Arial, sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--void);
+  color:var(--bone);
+  font-family:var(--sans);
+  font-weight:300;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--bronze);color:var(--void)}
+a{color:inherit}
+svg{display:block}
+.anim{transform-box:fill-box}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.eyebrow{
+  font-family:var(--sans);font-weight:500;font-size:12px;
+  letter-spacing:.34em;text-transform:uppercase;color:var(--sandstone);
+}
+.serif-head{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:.01em}
+.gold-grad{
+  background:linear-gradient(100deg,#f8f4ea 0%, #f0d99b 45%, #c99f52 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+sup{font-size:.55em;color:var(--sandstone);font-weight:400}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation:none!important;transition:none!important}
+}
+
+/* ---------- Nav ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;padding:20px 0;
+  background:linear-gradient(to bottom, rgba(6,5,4,.92), rgba(6,5,4,0));
+}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.mark{
+  font-family:var(--serif);font-size:17px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--bone);text-decoration:none;
+}
+.mark span{color:var(--sandstone)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.sound-btn{
+  display:flex;align-items:center;gap:8px;background:none;
+  border:1px solid var(--hairline);color:var(--caption);cursor:pointer;
+  font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  padding:9px 16px;border-radius:100px;transition:all .3s ease;
+}
+.sound-btn:hover,.sound-btn.on{color:var(--sandstone);border-color:var(--bronze)}
+.sound-btn .bars{display:inline-flex;align-items:flex-end;gap:2px;height:10px}
+.sound-btn .bars i{width:2px;height:4px;background:currentColor;border-radius:1px}
+.sound-btn.on .bars i{animation:eq 1s ease-in-out infinite}
+.sound-btn.on .bars i:nth-child(2){animation-delay:.2s}
+.sound-btn.on .bars i:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:4px}50%{height:10px}}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:130px 24px 60px;
+}
+.hero-art{width:min(780px,94vw);margin:0 auto -10px;display:block}
+.hero h1{font-size:clamp(42px,6.4vw,80px);margin:30px auto 18px}
+.hero .sub{max-width:520px;margin:0 auto;color:var(--caption);font-size:16px}
+.stage{opacity:0;animation:stagein 1.2s ease forwards}
+.stage.s2{animation-delay:.25s}.stage.s3{animation-delay:.5s}
+@keyframes stagein{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.scroll-hint{
+  margin-top:54px;width:1px;height:56px;
+  background:linear-gradient(to bottom, var(--sandstone), transparent);
+  animation:hint 2.6s ease-in-out infinite;
+}
+@keyframes hint{0%,100%{opacity:.25}50%{opacity:.9}}
+
+/* ---------- animation library ---------- */
+.breathe{animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+.sweep{animation:sweep 9s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:translateX(330px) skewX(-14deg)}50%{transform:translateX(520px) skewX(-14deg)}}
+.mote{animation:mote 9s ease-in-out infinite}
+.mote.m2{animation-delay:-3s}.mote.m3{animation-delay:-6s}
+@keyframes mote{0%,100%{opacity:0;transform:translateY(0)}50%{opacity:.75;transform:translateY(-15px)}}
+.winkA{animation:wink 6s linear infinite}
+.winkB{animation:wink 6s linear infinite;animation-delay:-2.4s}
+@keyframes wink{0%,46%,54%,100%{opacity:.75}50%{opacity:.15}}
+.flick{transform-origin:center bottom;animation:flick 1.7s ease-in-out infinite}
+@keyframes flick{0%,100%{transform:scaleY(1) skewX(0deg)}30%{transform:scaleY(1.15) skewX(2.5deg)}65%{transform:scaleY(.92) skewX(-2.5deg)}}
+.npulse{animation:npulse 2.8s ease-in-out infinite}
+.npulse.d1{animation-delay:.6s}.npulse.d2{animation-delay:1.2s}.npulse.d3{animation-delay:1.8s}
+@keyframes npulse{0%,100%{opacity:.2}50%{opacity:1}}
+.spin{animation:spinz 16s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spinz{to{transform:rotate(360deg)}}
+.floaty{animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ---------- Stats ---------- */
+.stats{padding:120px 0 0}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr 1fr;max-width:1040px;margin:0 auto}
+.stat{text-align:center;padding:10px 34px 26px;position:relative}
+.stat + .stat::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:1px;
+  background:linear-gradient(to bottom, var(--sandstone), rgba(201,169,106,0));
+}
+.stat h3{
+  font-family:var(--sans);font-weight:500;font-size:clamp(19px,2.2vw,23px);
+  line-height:1.3;color:var(--gold);margin-bottom:14px;
+}
+.stat p{font-size:14px;color:var(--caption);font-weight:400}
+
+/* ---------- Feature sections ---------- */
+section.feature{padding:190px 0 0;text-align:center}
+.feature-head{max-width:620px;margin:0 auto 10px;padding:0 24px}
+.feature-head h2{font-size:clamp(30px,4.2vw,48px);margin-bottom:14px}
+.feature-head p{color:var(--caption);font-size:15.5px;font-weight:400}
+.feature-art{width:min(940px,96vw);display:block;margin:30px auto 0}
+.sector-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;margin-top:44px;padding:0 24px}
+.sector{
+  font-size:12.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--sandstone);display:flex;align-items:center;gap:12px;
+}
+.sector::before{content:'';width:5px;height:5px;transform:rotate(45deg);background:var(--bronze);display:inline-block}
+
+/* ---------- Relic grid ---------- */
+.relics{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:120px 80px;max-width:900px;margin:190px auto 0;padding:0 32px;
+}
+.relic{text-align:center}
+.relic svg{width:250px;height:250px;margin:0 auto 26px}
+.relic h3{font-family:var(--sans);font-weight:500;font-size:18px;color:var(--bone);margin-bottom:8px}
+.relic p{color:var(--caption);font-size:14px;font-weight:400}
+
+/* ---------- Books ---------- */
+.books-head{text-align:center;margin:210px auto 0;padding:0 24px}
+.books-head h2{font-size:clamp(30px,4vw,46px)}
+.books{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:90px;max-width:920px;margin:60px auto 0;text-align:center;padding:0 32px;
+}
+.bookcol svg{width:250px;height:250px;margin:0 auto 26px}
+.bookcol .tag{
+  display:block;font-size:11px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--sandstone);margin-bottom:14px;
+}
+.bookcol h3{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--bone);margin-bottom:10px;line-height:1.2}
+.bookcol p{color:var(--caption);font-size:14px;font-weight:400}
+
+/* ---------- CTA ---------- */
+.cta{text-align:center;padding:210px 24px 120px}
+.cta h2{font-size:clamp(44px,6vw,72px);margin:18px 0 14px}
+.cta .sub{color:var(--caption);font-size:15px;font-weight:400;margin-bottom:36px}
+.cta-btns{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;background:#f4efe4;color:#111;
+  font-family:var(--sans);font-weight:500;font-size:14.5px;
+  padding:14px 34px;border-radius:100px;text-decoration:none;transition:all .3s ease;
+}
+.btn:hover{background:var(--gold-bright);transform:translateY(-1px)}
+.btn-ghost{
+  display:inline-block;color:var(--sandstone);font-weight:500;font-size:14px;
+  text-decoration:underline;text-underline-offset:5px;
+  text-decoration-color:rgba(201,169,106,.4);transition:color .25s ease;padding:14px 4px;
+}
+.btn-ghost:hover{color:var(--gold-bright)}
+.cta-art{width:min(680px,92vw);display:block;margin:70px auto 0}
+
+/* ---------- Footer ---------- */
+footer{border-top:1px solid rgba(201,169,106,.12);padding:52px 0 64px}
+.footnotes{
+  max-width:820px;margin:0 auto 40px;color:#6f6a5e;
+  font-size:12px;line-height:2;font-weight:400;text-align:center;
+}
+.footer-row{
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+  color:#6f6a5e;font-size:12.5px;
+}
+.footer-row a{color:var(--sandstone);text-decoration:none;letter-spacing:.06em}
+.footer-row a:hover{color:var(--gold-bright)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px){
+  .stats-grid{grid-template-columns:1fr;max-width:420px}
+  .stat{padding:26px 10px}
+  .stat + .stat::before{
+    left:22%;right:22%;top:0;bottom:auto;width:auto;height:1px;
+    background:linear-gradient(to right, transparent, var(--sandstone), transparent);
+  }
+  .relics{grid-template-columns:1fr;gap:100px;margin-top:150px}
+  .books{grid-template-columns:1fr;gap:100px;max-width:460px}
+  .books-head{margin-top:160px}
+  section.feature{padding:150px 0 0}
+  .cta{padding:160px 24px 100px}
+  .sound-btn .lbl{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ SHARED DEFS ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- metals -->
+    <linearGradient id="gMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e2a8"/><stop offset=".45" stop-color="#cfa14f"/><stop offset="1" stop-color="#79581f"/>
+    </linearGradient>
+    <linearGradient id="gMetalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6528"/><stop offset=".5" stop-color="#eed597"/><stop offset="1" stop-color="#8a6528"/>
+    </linearGradient>
+    <linearGradient id="gMetalD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b98f3f"/><stop offset="1" stop-color="#543d16"/>
+    </linearGradient>
+    <radialGradient id="gDome" cx="38%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#fbecc0"/><stop offset=".4" stop-color="#d9ad5c"/><stop offset="1" stop-color="#6e4f1c"/>
+    </radialGradient>
+    <!-- stones -->
+    <linearGradient id="gRockA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c2314"/><stop offset="1" stop-color="#0d0a06"/>
+    </linearGradient>
+    <linearGradient id="gRockB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#221a0e"/><stop offset="1" stop-color="#090705"/>
+    </linearGradient>
+    <linearGradient id="gRockLit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b5327"/><stop offset="1" stop-color="#241b0e"/>
+    </linearGradient>
+    <linearGradient id="gFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2d18"/><stop offset=".6" stop-color="#54421f"/><stop offset="1" stop-color="#2b2110"/>
+    </linearGradient>
+    <!-- pale limestone -->
+    <linearGradient id="gPaleTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ddd1b8"/><stop offset="1" stop-color="#a2967c"/>
+    </linearGradient>
+    <linearGradient id="gPaleSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f8368"/><stop offset="1" stop-color="#57503f"/>
+    </linearGradient>
+    <!-- clay -->
+    <linearGradient id="gClay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a5138"/><stop offset="1" stop-color="#4e2c1e"/>
+    </linearGradient>
+    <!-- cavity glow -->
+    <radialGradient id="gCavity" cx="50%" cy="55%" r="65%">
+      <stop offset="0" stop-color="#2b1c08"/><stop offset="1" stop-color="#0a0703"/>
+    </radialGradient>
+    <!-- light -->
+    <linearGradient id="gDoor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7e3a6"/><stop offset=".45" stop-color="#e8c069"/><stop offset="1" stop-color="#8a5f22"/>
+    </linearGradient>
+    <linearGradient id="gSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff7dd" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff7dd" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff7dd" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gSpill" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f0cf7e" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#c79a45" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#c79a45" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e0b45c" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#e0b45c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flameG" cx="50%" cy="68%" r="60%">
+      <stop offset="0" stop-color="#fff3c9"/><stop offset=".55" stop-color="#f0b64a"/><stop offset="1" stop-color="#b06a14"/>
+    </radialGradient>
+    <linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060504" stop-opacity="0"/><stop offset="1" stop-color="#060504"/>
+    </linearGradient>
+
+    <!-- cast metal grain -->
+    <filter id="cast" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n1"/>
+      <feColorMatrix in="n1" type="matrix"
+        values="0 0 0 0 1  0 0 0 0 0.93  0 0 0 0 0.65  0.9 0.9 0.9 0 -1.4" result="sp"/>
+      <feComposite in="sp" in2="SourceGraphic" operator="in" result="spIn"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.45" numOctaves="2" seed="11" result="n2"/>
+      <feColorMatrix in="n2" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.65 0.65 0.65 0 -0.9" result="pit"/>
+      <feComposite in="pit" in2="SourceGraphic" operator="in" result="pitIn"/>
+      <feMerge>
+        <feMergeNode in="SourceGraphic"/><feMergeNode in="pitIn"/><feMergeNode in="spIn"/>
+      </feMerge>
+    </filter>
+    <!-- rough stone pitting -->
+    <filter id="rocktex" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="3" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.8 0.8 0.8 0 -1.0" result="d"/>
+      <feComposite in="d" in2="SourceGraphic" operator="in" result="dIn"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="dIn"/></feMerge>
+    </filter>
+    <filter id="soft4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="soft10"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="soft20"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top">Denish <span>Sonani</span></a>
+    <div class="nav-right">
+      <button class="sound-btn" id="soundBtn" aria-pressed="false" aria-label="Toggle ambient sound">
+        <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="lbl">Sound</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO : skyscraper facade carved into a sandstone cliff ============ -->
+<header class="hero" id="top">
+
+  <svg class="hero-art stage" data-plx="0.05" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A monumental skyscraper facade carved into a golden sandstone cliff, light pouring from its entrance">
+    <defs>
+      <clipPath id="doorClip"><path d="M392 528 L396 188 L508 188 L512 528 Z"/></clipPath>
+    </defs>
+
+    <!-- faceted cliffs -->
+    <g filter="url(#rocktex)">
+      <path d="M0 620 L0 140 L90 60 L200 120 L260 300 L300 620 Z" fill="url(#gRockA)"/>
+      <path d="M90 60 L200 120 L168 210 L60 170 Z" fill="#231a0e"/>
+      <path d="M0 330 L120 260 L230 400 L250 620 L0 620 Z" fill="#170f08" opacity=".85"/>
+      <path d="M120 260 L230 400 L150 420 L70 330 Z" fill="#1d140b"/>
+      <path d="M900 620 L900 60 L760 20 L660 130 L640 380 L650 620 Z" fill="url(#gRockB)"/>
+      <path d="M760 20 L660 130 L742 190 L820 90 Z" fill="#201709"/>
+      <path d="M900 300 L780 250 L700 430 L720 620 L900 620 Z" fill="#120c06" opacity=".9"/>
+    </g>
+    <path d="M90 60 L200 120" stroke="#8a6b35" stroke-width="2" opacity=".55"/>
+    <path d="M120 260 L230 400" stroke="#7a5e2c" stroke-width="1.6" opacity=".4"/>
+    <path d="M760 20 L660 130" stroke="#8a6b35" stroke-width="2" opacity=".5"/>
+    <path d="M780 250 L700 430" stroke="#6d5326" stroke-width="1.5" opacity=".35"/>
+
+    <!-- back wall -->
+    <path d="M240 620 L260 80 L680 60 L670 620 Z" fill="#1d160c" filter="url(#rocktex)"/>
+
+    <!-- floor + spill -->
+    <rect x="0" y="530" width="900" height="90" fill="#181207"/>
+    <rect x="0" y="530" width="900" height="90" fill="url(#fadeB)" opacity=".7"/>
+    <ellipse class="breathe" cx="450" cy="560" rx="330" ry="55" fill="url(#gSpill)" filter="url(#soft20)"/>
+    <path class="breathe" d="M410 540 L490 540 L680 606 L220 606 Z" fill="#eecb79" opacity=".16" filter="url(#soft10)"/>
+
+    <!-- stepped art-deco crown -->
+    <path d="M352 84 L548 84 L546 100 L354 100 Z" fill="url(#gFrame)" filter="url(#rocktex)"/>
+    <path d="M352 84 L548 84" stroke="#c9a45a" stroke-width="1.6" opacity=".6"/>
+    <path d="M334 100 L566 100 L564 118 L336 118 Z" fill="url(#gFrame)" filter="url(#rocktex)"/>
+    <path d="M334 100 L566 100" stroke="#c9a45a" stroke-width="1.6" opacity=".6"/>
+
+    <!-- facade frame -->
+    <path d="M310 545 L318 118 L586 118 L594 545 Z" fill="url(#gFrame)" filter="url(#rocktex)"/>
+    <path d="M310 545 L318 118 L586 118 L594 545 Z" stroke="#a67e3a" stroke-opacity=".4" stroke-width="1.5" fill="none"/>
+    <path d="M318 118 L586 118" stroke="#c9a45a" stroke-width="2" opacity=".55"/>
+    <path d="M336 522 L342 142 L562 142 L568 522 Z" fill="none" stroke="#caa15a" stroke-opacity=".5" stroke-width="1.4"/>
+
+    <!-- doorway of light -->
+    <g clip-path="url(#doorClip)">
+      <rect x="380" y="180" width="140" height="360" fill="url(#gDoor)"/>
+      <rect class="breathe" x="396" y="188" width="112" height="345" fill="#fdf0c4" opacity=".45" filter="url(#soft10)"/>
+      <rect class="sweep" x="0" y="170" width="110" height="380" fill="url(#gSweep)"/>
+    </g>
+
+    <!-- minimalist geometric etchings: curtain-wall grid, left side -->
+    <g stroke="#dcb672" stroke-width="1.2" opacity=".55" fill="none">
+      <path d="M348 168 L378 168 L378 508 L348 508 Z"/>
+      <path d="M363 168 L363 508"/>
+      <path d="M348 210 L378 210 M348 252 L378 252 M348 294 L378 294 M348 336 L378 336 M348 378 L378 378 M348 420 L378 420 M348 462 L378 462"/>
+    </g>
+    <!-- right side -->
+    <g stroke="#dcb672" stroke-width="1.2" opacity=".55" fill="none">
+      <path d="M522 168 L552 168 L552 508 L522 508 Z"/>
+      <path d="M537 168 L537 508"/>
+      <path d="M522 210 L552 210 M522 252 L552 252 M522 294 L552 294 M522 336 L552 336 M522 378 L552 378 M522 420 L552 420 M522 462 L552 462"/>
+    </g>
+    <!-- lintel etching -->
+    <g stroke="#dcb672" stroke-width="1.2" opacity=".6" fill="none">
+      <path d="M338 130 L562 130"/>
+      <path d="M352 150 L378 150 M392 150 L418 150 M432 150 L458 150 M472 150 L498 150 M512 150 L538 150"/>
+      <path d="M352 162 L538 162" opacity=".5"/>
+    </g>
+
+    <!-- dust motes -->
+    <g fill="#f0d48a">
+      <circle class="mote"    cx="430" cy="470" r="1.8"/>
+      <circle class="mote m2" cx="470" cy="430" r="1.4"/>
+      <circle class="mote m3" cx="452" cy="500" r="2"/>
+      <circle class="mote m2" cx="500" cy="480" r="1.3"/>
+      <circle class="mote"    cx="410" cy="380" r="1.2"/>
+    </g>
+    <rect x="0" y="560" width="900" height="60" fill="url(#fadeB)"/>
+  </svg>
+
+  <p class="eyebrow stage s2">Dr. Denish Sonani &nbsp;·&nbsp; Owner's Representative</p>
+  <h1 class="serif-head gold-grad stage s2">Building, elevated.</h1>
+  <p class="sub stage s3">Construction program leadership, sharpened by applied AI.</p>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <h3>A good steward<br>of owner's money</h3>
+        <p>Budgets treated like a trust.</p>
+      </div>
+      <div class="stat reveal">
+        <h3>Ph.D.<br>Management<sup>1</sup></h3>
+        <p>Predictive analytics in construction.</p>
+      </div>
+      <div class="stat reveal">
+        <h3>120+<br>Professionals trained<sup>2</sup></h3>
+        <p>In AI-enabled program delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE 1 : the crane medallion, balanced on granite ============ -->
+<section class="feature">
+  <div class="feature-head reveal">
+    <h2 class="serif-head gold-grad">A good steward<br>of owner's money</h2>
+    <p>Change orders challenged. Contingency protected. Every cent accounted for.</p>
+  </div>
+
+  <svg class="feature-art reveal" viewBox="0 0 900 470" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A gold medallion engraved with a tower crane, balanced on its edge on a chiseled granite slab">
+    <ellipse cx="440" cy="210" rx="300" ry="190" fill="url(#halo)"/>
+
+    <!-- granite slab, raking light -->
+    <g filter="url(#rocktex)">
+      <path d="M80 336 L160 322 L268 330 L386 318 L520 328 L664 316 L790 328 L842 336 L820 434 L108 434 Z" fill="url(#gRockA)"/>
+      <path d="M80 336 L160 322 L268 330 L386 318 L520 328 L664 316 L790 328 L842 336 L838 352 L84 352 Z" fill="url(#gRockLit)"/>
+    </g>
+    <path d="M84 340 L400 328" stroke="#e8cd8d" stroke-width="1.6" opacity=".5"/>
+    <rect x="60" y="392" width="800" height="80" fill="url(#fadeB)"/>
+
+    <!-- coin shadow, long and crisp -->
+    <path d="M436 340 L788 356 L776 374 L438 352 Z" fill="#000" opacity=".55"/>
+
+    <!-- the medallion -->
+    <g transform="rotate(-7 430 192)">
+      <!-- thickness -->
+      <circle cx="422" cy="192" r="146" fill="url(#gMetalD)"/>
+      <!-- face -->
+      <circle cx="432" cy="192" r="146" fill="url(#gDome)" filter="url(#cast)"/>
+      <!-- rim + tick engraving -->
+      <circle cx="432" cy="192" r="138" fill="none" stroke="url(#gMetalH)" stroke-width="9"/>
+      <circle cx="432" cy="192" r="128" fill="none" stroke="#5d431a" stroke-width="7" stroke-dasharray="2.5 9.1" opacity=".7"/>
+      <!-- concentric lattice rings -->
+      <circle cx="432" cy="192" r="116" fill="none" stroke="#6b4d1d" stroke-width="1.6" opacity=".55"/>
+      <circle cx="432" cy="192" r="112" fill="none" stroke="#f2dfa4" stroke-width="1" opacity=".4"/>
+      <circle cx="432" cy="192" r="98"  fill="none" stroke="#6b4d1d" stroke-width="1.6" opacity=".5"/>
+      <circle cx="432" cy="192" r="94"  fill="none" stroke="#f2dfa4" stroke-width="1" opacity=".35"/>
+      <circle cx="432" cy="192" r="84"  fill="none" stroke="#6b4d1d" stroke-width="1.4" opacity=".45"/>
+
+      <!-- engraved tower crane -->
+      <g stroke="#5d431a" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M424 258 L428 132 M440 258 L436 132"/>
+        <path d="M426 246 L438 234 M438 246 L426 234 M426 222 L438 210 M438 222 L426 210 M426 198 L438 186 M438 198 L426 186 M426 174 L438 162 M438 174 L426 162 M426 150 L438 144"/>
+        <path d="M418 132 L446 132 L446 124 L418 124 Z"/>
+        <path d="M432 124 L432 104"/>
+        <path d="M446 128 L508 132 M446 138 L502 140"/>
+        <path d="M456 132 L466 139 M470 133 L480 140 M484 134 L494 140"/>
+        <path d="M418 128 L376 131 M418 136 L382 138"/>
+        <path d="M432 106 L494 130 M432 106 L384 129"/>
+        <path d="M486 140 L486 168"/>
+        <path d="M480 168 L492 168 L492 178 L480 178 Z"/>
+      </g>
+      <!-- highlight echo of engraving -->
+      <g stroke="#f6e2a8" stroke-width="1" fill="none" opacity=".45" transform="translate(1 1)">
+        <path d="M424 258 L428 132 M440 258 L436 132"/>
+        <path d="M446 128 L508 132"/>
+        <path d="M432 106 L494 130 M432 106 L384 129"/>
+      </g>
+      <!-- rotating glint -->
+      <g class="anim spin">
+        <circle cx="432" cy="192" r="138" fill="none" stroke="none"/>
+        <circle cx="432" cy="192" r="122" fill="none" stroke="#fff6d8" stroke-width="13" stroke-dasharray="52 714" stroke-linecap="round" opacity=".35" filter="url(#soft4)"/>
+      </g>
+      <circle cx="432" cy="192" r="146" fill="none" stroke="#f8e7b4" stroke-width="1.2" opacity=".5"/>
+    </g>
+
+    <!-- contact glow -->
+    <ellipse cx="436" cy="340" rx="34" ry="6" fill="#f0cf7e" opacity=".5" filter="url(#soft4)"/>
+    <ellipse cx="436" cy="352" rx="70" ry="10" fill="#c79a45" opacity=".2" filter="url(#soft10)"/>
+  </svg>
+</section>
+
+<!-- ============ FEATURE 2 : excavator bucket revealing a golden city ============ -->
+<section class="feature">
+  <div class="feature-head reveal">
+    <h2 class="serif-head gold-grad">From school bonds<br>to data centers</h2>
+  </div>
+
+  <svg class="feature-art reveal" viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A fractured basalt excavator bucket, hollowed to reveal a miniature golden city rising inside">
+    <ellipse cx="450" cy="250" rx="330" ry="210" fill="url(#halo)"/>
+
+    <!-- outer basalt shell, fractured -->
+    <g filter="url(#rocktex)">
+      <path d="M238 128 L204 176 L214 232 L196 292 L228 356 L294 408 L380 438 L488 448 L586 428 L654 386 L688 322 L678 262 L696 206 L664 186 L640 210 L612 174 L586 196 L560 158 L520 182 L470 148 L424 176 L376 142 L330 170 L286 138 Z" fill="url(#gRockB)"/>
+      <path d="M238 128 L286 138 L330 170 L280 196 L226 168 Z" fill="#1c150a"/>
+      <path d="M196 292 L228 356 L286 380 L246 306 Z" fill="#150f07"/>
+      <path d="M654 386 L688 322 L640 330 L610 380 Z" fill="#181107"/>
+    </g>
+    <!-- fracture edge lights -->
+    <path d="M238 128 L204 176 M664 186 L696 206" stroke="#8a6b35" stroke-width="2" opacity=".6"/>
+    <path d="M228 356 L294 408" stroke="#6d5326" stroke-width="1.6" opacity=".45"/>
+
+    <!-- teeth on digging edge -->
+    <g filter="url(#rocktex)">
+      <path d="M300 424 L326 470 L348 428 Z" fill="url(#gRockB)"/>
+      <path d="M382 440 L406 486 L428 444 Z" fill="url(#gRockB)"/>
+      <path d="M466 448 L488 492 L510 448 Z" fill="url(#gRockB)"/>
+      <path d="M548 436 L568 480 L590 432 Z" fill="url(#gRockB)"/>
+    </g>
+    <path d="M326 470 L348 428 M406 486 L428 444 M488 492 L510 448 M568 480 L590 432" stroke="#a67e3a" stroke-width="1.6" opacity=".6"/>
+
+    <!-- inner cavity -->
+    <path d="M262 200 L250 268 L272 330 L326 378 L410 402 L500 406 L576 384 L626 338 L642 282 L630 232 L596 250 L556 216 L512 240 L462 206 L414 234 L364 202 L318 228 Z" fill="url(#gCavity)"/>
+    <!-- inner lip light -->
+    <path d="M262 200 L318 228 L364 202 L414 234 L462 206 L512 240 L556 216 L596 250 L630 232" stroke="#f6e2a8" stroke-width="2" opacity=".7" fill="none"/>
+
+    <!-- city floor grid -->
+    <g stroke="#b18a3e" stroke-width="1.1" opacity=".5" fill="none">
+      <path d="M292 344 Q450 372 612 336"/>
+      <path d="M306 314 Q450 338 600 308"/>
+      <path d="M322 286 Q450 306 586 282"/>
+      <path d="M350 350 L376 268 M420 366 L430 276 M500 368 L496 276 M568 350 L546 272"/>
+    </g>
+
+    <!-- golden skyscrapers -->
+    <g filter="url(#cast)">
+      <path d="M382 332 L382 252 L398 252 L398 332 Z" fill="url(#gMetal)"/>
+      <path d="M414 344 L414 216 L432 216 L432 344 Z" fill="url(#gMetal)"/>
+      <path d="M446 350 L446 236 L460 236 L460 350 Z" fill="url(#gMetal)"/>
+      <path d="M474 348 L474 196 L494 196 L494 348 Z" fill="url(#gMetal)"/>
+      <path d="M508 342 L508 246 L522 246 L522 342 Z" fill="url(#gMetal)"/>
+      <path d="M538 330 L538 262 L552 262 L552 330 Z" fill="url(#gMetal)"/>
+    </g>
+    <path d="M484 196 L484 174" stroke="#f2dfa4" stroke-width="2"/>
+    <circle class="npulse" cx="484" cy="171" r="2.6" fill="#ffe9a8"/>
+    <!-- windows -->
+    <g fill="#ffe9a8">
+      <rect class="winkA" x="418" y="228" width="3" height="4"/><rect x="426" y="244" width="3" height="4" opacity=".6"/>
+      <rect x="418" y="262" width="3" height="4" opacity=".45"/><rect class="winkB" x="426" y="286" width="3" height="4"/>
+      <rect x="479" y="210" width="3.4" height="4.6" opacity=".7"/><rect class="winkB" x="487" y="230" width="3.4" height="4.6"/>
+      <rect x="479" y="252" width="3.4" height="4.6" opacity=".5"/><rect class="winkA" x="487" y="276" width="3.4" height="4.6"/>
+      <rect x="450" y="248" width="3" height="4" opacity=".6"/><rect x="450" y="272" width="3" height="4" opacity=".4"/>
+      <rect class="winkA" x="512" y="258" width="3" height="4"/><rect x="542" y="272" width="3" height="4" opacity=".5"/>
+      <rect x="386" y="264" width="3" height="4" opacity=".55"/><rect class="winkB" x="390" y="290" width="3" height="4"/>
+    </g>
+    <!-- city glow -->
+    <ellipse class="breathe" cx="466" cy="300" rx="130" ry="60" fill="#e8c069" opacity=".16" filter="url(#soft20)"/>
+
+    <!-- dust + under-shadow -->
+    <g fill="#f0d48a">
+      <circle class="mote" cx="330" cy="240" r="1.8"/>
+      <circle class="mote m2" cx="600" cy="220" r="1.5"/>
+      <circle class="mote m3" cx="520" cy="180" r="1.6"/>
+    </g>
+    <ellipse cx="450" cy="486" rx="230" ry="12" fill="#c79a45" opacity=".12" filter="url(#soft20)"/>
+  </svg>
+
+  <div class="sector-row reveal">
+    <span class="sector">K-12 public bonds</span>
+    <span class="sector">Luxury resorts</span>
+    <span class="sector">Master-planned communities</span>
+    <span class="sector">Data centers</span>
+  </div>
+</section>
+
+<!-- ============ RELIC GRID ============ -->
+<div class="relics">
+
+  <!-- HARD HAT GEODE -->
+  <div class="relic reveal">
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <ellipse cx="125" cy="120" rx="110" ry="100" fill="url(#halo)"/>
+      <g class="anim floaty">
+        <!-- left half: craggy rock shell -->
+        <g filter="url(#rocktex)">
+          <path d="M121 58 L104 62 L88 74 L76 92 L66 114 L60 138 L62 152 L121 152 Z" fill="url(#gRockB)"/>
+          <path d="M104 62 L88 74 L96 96 L112 86 Z" fill="#1c150a"/>
+          <path d="M66 114 L60 138 L78 142 L82 120 Z" fill="#150f07"/>
+          <!-- left brim, rough -->
+          <path d="M44 152 L121 152 L121 168 L52 168 L40 160 Z" fill="url(#gRockB)"/>
+        </g>
+        <path d="M104 62 L88 74 M66 114 L60 138" stroke="#8a6b35" stroke-width="1.6" opacity=".5"/>
+
+        <!-- cut face -->
+        <rect x="117" y="56" width="8" height="112" fill="url(#gMetalH)" filter="url(#cast)"/>
+        <rect x="117" y="56" width="8" height="112" fill="none" stroke="#f6e2a8" stroke-width="1" opacity=".6"/>
+
+        <!-- right half: shell sliver + golden superstructure inside -->
+        <path d="M129 58 C168 62 190 100 192 152 L184 152 C182 106 162 70 129 66 Z" fill="url(#gMetalD)" filter="url(#cast)"/>
+        <path d="M129 66 C160 70 178 108 180 152 L129 152 Z" fill="#120c05"/>
+        <!-- scaffolding filaments -->
+        <g stroke="#e2c27a" stroke-width="1.5" fill="none">
+          <path d="M137 152 L137 78 M151 152 L151 86 M165 152 L165 102 M177 152 L177 124"/>
+          <path d="M129 96 L158 96 M129 116 L170 116 M129 136 L178 136"/>
+          <path d="M137 116 L151 96 M151 136 L165 116 M137 136 L151 116"/>
+        </g>
+        <g stroke="#f6e2a8" stroke-width="2.2" fill="none">
+          <path d="M143 152 L143 82 M129 106 L164 106"/>
+        </g>
+        <circle class="npulse" cx="143" cy="82" r="2.4" fill="#ffe9a8"/>
+        <circle class="npulse d2" cx="164" cy="106" r="2.4" fill="#ffe9a8"/>
+        <!-- right brim: gold cross-section -->
+        <path d="M129 152 L206 152 L198 160 L129 168 Z" fill="url(#gMetal)" filter="url(#cast)"/>
+        <path d="M129 152 L206 152" stroke="#f8e7b4" stroke-width="1.2" opacity=".7"/>
+      </g>
+      <ellipse cx="125" cy="196" rx="80" ry="8" fill="#c79a45" opacity=".14" filter="url(#soft10)"/>
+    </svg>
+    <h3>Program leadership</h3>
+    <p>Groundbreaking to ribbon-cutting.</p>
+  </div>
+
+  <!-- SAFETY VEST MEDALLION -->
+  <div class="relic reveal">
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <!-- sandstone slab, top-down -->
+      <g filter="url(#rocktex)">
+        <path d="M38 44 L214 38 L220 208 L44 214 Z" fill="#4a3a1d"/>
+        <path d="M38 44 L214 38 L212 48 L42 54 Z" fill="#6b5327"/>
+      </g>
+      <!-- crisp offset shadow -->
+      <circle cx="134" cy="134" r="82" fill="#000" opacity=".45"/>
+      <!-- medallion -->
+      <g filter="url(#cast)">
+        <circle cx="124" cy="124" r="84" fill="#c39a4c"/>
+        <circle cx="124" cy="124" r="84" fill="url(#gDome)" opacity=".55"/>
+      </g>
+      <circle cx="124" cy="124" r="77" fill="none" stroke="url(#gMetalH)" stroke-width="7"/>
+      <circle cx="124" cy="124" r="69" fill="none" stroke="#5d431a" stroke-width="5" stroke-dasharray="2 7.2" opacity=".65"/>
+      <!-- vest relief -->
+      <path d="M96 84 C102 79 111 76 114 76 C116 84 132 84 134 76 C137 76 146 79 152 84 C156 88 158 96 158 103 L155 168 C155 173 152 175 147 175 L101 175 C96 175 93 173 93 168 L90 103 C90 96 92 88 96 84 Z" fill="#a5813d"/>
+      <path d="M114 76 C116 84 132 84 134 76 L134 92 C131 99 117 99 114 92 Z" fill="#6e5423"/>
+      <!-- polished stripes -->
+      <path d="M103 86 C106 83 110 81 113 81 L115 175 L103 175 Z" fill="url(#gDome)"/>
+      <path d="M145 86 C142 83 138 81 135 81 L133 175 L145 175 Z" fill="url(#gDome)"/>
+      <path d="M91 138 L157 138 L156.5 148 L91.5 148 Z" fill="url(#gMetalH)"/>
+      <!-- engraved outline + zip -->
+      <path d="M96 84 C102 79 111 76 114 76 M134 76 C137 76 146 79 152 84" stroke="#5d431a" stroke-width="1.6" fill="none"/>
+      <path d="M124 96 L124 175" stroke="#5d431a" stroke-width="1.4" stroke-dasharray="2.5 2.5"/>
+      <!-- glints -->
+      <path d="M106 92 L109 120 M140 92 L138 118" stroke="#fff6d8" stroke-width="1.4" opacity=".7"/>
+      <circle cx="124" cy="124" r="84" fill="none" stroke="#f8e7b4" stroke-width="1" opacity=".5"/>
+    </svg>
+    <h3>AI, for the people who build</h3>
+    <p>120+ professionals trained.</p>
+  </div>
+
+  <!-- THE BRICK : half clay, half gold -->
+  <div class="relic reveal">
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <ellipse cx="125" cy="120" rx="108" ry="96" fill="url(#halo)"/>
+      <g class="anim floaty" style="animation-duration:8s">
+        <!-- top face: gold -->
+        <path d="M62 106 L172 78 L202 92 L92 122 Z" fill="url(#gMetal)" filter="url(#cast)"/>
+        <!-- side face -->
+        <path d="M172 78 L202 92 L208 150 L178 138 Z" fill="url(#gMetalD)" filter="url(#cast)"/>
+        <path d="M178 138 L208 150 L210 170 L181 160 Z" fill="url(#gClay)" filter="url(#rocktex)"/>
+        <!-- front face: split gold / clay -->
+        <path d="M62 106 L172 78 L178 138 L68 164 Z" fill="url(#gMetal)" filter="url(#cast)"/>
+        <path d="M68 164 L178 138 L181 160 L72 188 Z" fill="url(#gClay)" filter="url(#rocktex)"/>
+        <!-- guilloche on gold -->
+        <g stroke="#8a6528" stroke-width="1" fill="none" opacity=".7">
+          <path d="M66 118 Q94 104 122 110 Q150 116 176 96"/>
+          <path d="M67 130 Q95 116 123 122 Q151 128 177 108"/>
+          <path d="M68 142 Q96 128 124 134 Q152 140 178 120"/>
+        </g>
+        <g stroke="#f6e2a8" stroke-width=".8" fill="none" opacity=".5">
+          <path d="M66 124 Q94 110 122 116 Q150 122 176 102"/>
+          <path d="M67 136 Q95 122 123 128 Q151 134 177 114"/>
+        </g>
+        <!-- clay pores -->
+        <g fill="#2c170e" opacity=".8">
+          <circle cx="88" cy="172" r="1.6"/><circle cx="112" cy="166" r="1.3"/>
+          <circle cx="136" cy="158" r="1.7"/><circle cx="158" cy="150" r="1.2"/>
+          <circle cx="100" cy="180" r="1.2"/><circle cx="148" cy="164" r="1.4"/>
+        </g>
+        <!-- split line + edge lights -->
+        <path d="M68 164 L178 138" stroke="#f8e7b4" stroke-width="1.4" opacity=".8"/>
+        <path d="M62 106 L172 78" stroke="#fbeec2" stroke-width="1.6" opacity=".7"/>
+      </g>
+      <!-- travertine ledge -->
+      <g filter="url(#rocktex)">
+        <path d="M52 196 L138 188 L150 214 L44 222 Z" fill="url(#gPaleSide)"/>
+        <path d="M52 196 L138 188 L134 196 L58 203 Z" fill="url(#gPaleTop)"/>
+      </g>
+      <ellipse cx="130" cy="226" rx="80" ry="8" fill="#c79a45" opacity=".13" filter="url(#soft10)"/>
+    </svg>
+    <h3>Education &amp; research</h3>
+    <p>Ph.D. · Predictive analytics in construction.</p>
+  </div>
+
+  <!-- WORK BOOT CROSS-SECTION -->
+  <div class="relic reveal">
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <ellipse cx="125" cy="122" rx="108" ry="98" fill="url(#halo)"/>
+      <g class="anim floaty" style="animation-duration:8.5s">
+        <!-- granite boot silhouette -->
+        <g filter="url(#rocktex)">
+          <path d="M96 52 L154 48 L160 72 L166 118 L186 138 L196 160 L192 178 L44 184 L40 164 L44 148 L58 140 L64 120 L74 96 L84 70 Z" fill="url(#gRockB)"/>
+          <path d="M96 52 L154 48 L150 62 L100 66 Z" fill="#1e160b"/>
+          <path d="M186 138 L196 160 L176 158 L170 142 Z" fill="#161009"/>
+        </g>
+        <path d="M96 52 L154 48" stroke="#8a6b35" stroke-width="1.6" opacity=".55"/>
+        <!-- lace grooves -->
+        <path d="M104 74 L142 70 M108 88 L146 84 M112 102 L150 98" stroke="#0a0703" stroke-width="3.4" opacity=".7" stroke-linecap="round"/>
+
+        <!-- cut window: foundation cross-section -->
+        <path d="M66 126 L156 120 L160 174 L58 178 Z" fill="url(#gCavity)"/>
+        <path d="M66 126 L156 120 L160 174 L58 178 Z" fill="none" stroke="url(#gMetalH)" stroke-width="3"/>
+        <!-- strata -->
+        <path d="M63 144 L158 138 M61 160 L159 155" stroke="#54421f" stroke-width="2" opacity=".8"/>
+        <!-- golden pillars -->
+        <g filter="url(#cast)">
+          <path d="M80 126 L86 126 L85 176 L79 176 Z" fill="url(#gMetal)"/>
+          <path d="M106 124 L112 124 L111 176 L105 176 Z" fill="url(#gMetal)"/>
+          <path d="M132 122 L138 122 L138 175 L132 175 Z" fill="url(#gMetal)"/>
+        </g>
+        <!-- micro-grid in deepest layer -->
+        <g stroke="#b18a3e" stroke-width=".9" opacity=".6">
+          <path d="M62 166 L159 161 M62 171 L159 166"/>
+          <path d="M70 160 L71 176 M92 159 L93 176 M118 158 L119 175 M146 156 L147 174"/>
+        </g>
+        <circle class="npulse" cx="83" cy="150" r="2.2" fill="#ffe9a8"/>
+        <circle class="npulse d1" cx="109" cy="148" r="2.2" fill="#ffe9a8"/>
+        <circle class="npulse d3" cx="135" cy="146" r="2.2" fill="#ffe9a8"/>
+      </g>
+      <ellipse cx="122" cy="206" rx="86" ry="8" fill="#c79a45" opacity=".14" filter="url(#soft10)"/>
+    </svg>
+    <h3>Nine years in the field</h3>
+    <p>Every layer, from the ground down.</p>
+  </div>
+
+</div>
+
+<!-- ============ BOOKS ============ -->
+<div class="books-head reveal">
+  <h2 class="serif-head gold-grad">Two books, two worlds</h2>
+</div>
+<div class="books">
+
+  <div class="bookcol reveal">
+    <!-- stone book with gold fore-edge -->
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <ellipse cx="125" cy="122" rx="106" ry="98" fill="url(#halo)"/>
+      <g class="anim floaty" style="animation-duration:7.5s">
+        <!-- gold page block -->
+        <g filter="url(#cast)">
+          <path d="M170 52 L188 62 L188 196 L170 206 Z" fill="url(#gMetal)"/>
+        </g>
+        <path d="M173 60 L184 66 M173 74 L184 80 M173 88 L184 94 M173 102 L184 108 M173 116 L184 122 M173 130 L184 136 M173 144 L184 150 M173 158 L184 164 M173 172 L184 178 M173 186 L184 192" stroke="#79581f" stroke-width="1.4"/>
+        <path d="M170 52 L188 62" stroke="#f8e7b4" stroke-width="1.2" opacity=".7"/>
+        <!-- rough stone cover -->
+        <g filter="url(#rocktex)">
+          <path d="M58 48 L170 46 L172 208 L60 210 L54 178 L60 128 L52 84 Z" fill="url(#gRockA)"/>
+          <path d="M58 48 L170 46 L168 58 L64 60 Z" fill="#241b0e"/>
+        </g>
+        <!-- gold spine band -->
+        <path d="M58 48 L74 48 L76 210 L60 210 L54 178 L60 128 L52 84 Z" fill="url(#gMetalD)" filter="url(#cast)"/>
+        <path d="M74 48 L76 210" stroke="#f0d99b" stroke-width="1.2" opacity=".6"/>
+        <!-- engraved frame + motif -->
+        <path d="M90 66 L158 65 L160 190 L92 192 Z" stroke="#c9a45a" stroke-width="1.4" fill="none"/>
+        <g filter="url(#cast)">
+          <path d="M104 116 C104 96 112 88 124 88 C136 88 144 96 144 116 Z" fill="url(#gDome)"/>
+          <ellipse cx="124" cy="117" rx="29" ry="5.5" fill="url(#gMetal)"/>
+        </g>
+        <path d="M104 134 L114 134 L119 141 L132 141 M144 134 L136 134 M124 148 L124 158" stroke="#dbb867" stroke-width="1.6" fill="none"/>
+        <circle class="npulse" cx="132" cy="141" r="2.6" fill="#f3e0ab"/>
+        <circle class="npulse d2" cx="124" cy="158" r="2.6" fill="#f3e0ab"/>
+        <path d="M100 172 L148 171 M108 181 L140 180" stroke="#c9a45a" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="125" cy="226" rx="76" ry="8" fill="#c79a45" opacity=".14" filter="url(#soft10)"/>
+    </svg>
+    <span class="tag">For construction professionals · English</span>
+    <h3>AI in the Field</h3>
+    <p>For the people who actually build.</p>
+  </div>
+
+  <div class="bookcol reveal">
+    <!-- diya on chiseled stone -->
+    <svg viewBox="0 0 250 250" fill="none" aria-hidden="true">
+      <ellipse cx="125" cy="116" rx="104" ry="98" fill="url(#halo)"/>
+      <ellipse cx="158" cy="100" rx="44" ry="54" fill="url(#flameG)" opacity=".22" filter="url(#soft20)"/>
+      <g class="anim flick">
+        <path d="M158 62 C172 83 174 102 158 112 C142 102 144 83 158 62 Z" fill="url(#flameG)"/>
+        <path d="M158 83 C164 93 164 104 158 109 C152 104 152 93 158 83 Z" fill="#fff6d8"/>
+      </g>
+      <path d="M158 112 L158 120" stroke="#3a2a10" stroke-width="4" stroke-linecap="round"/>
+      <g filter="url(#cast)">
+        <path d="M64 130 Q68 119 83 119 L143 119 Q160 119 168 111 L176 117 Q168 130 153 131 L170 131 Q179 131 177 141 Q166 171 122 171 Q78 171 68 141 Q65 133 64 130 Z" fill="url(#gMetal)"/>
+        <ellipse cx="121" cy="123" rx="48" ry="7" fill="#543d16"/>
+        <ellipse cx="121" cy="121" rx="48" ry="7" fill="#2e2007"/>
+      </g>
+      <ellipse cx="136" cy="120" rx="21" ry="3" fill="#e8c069" opacity=".5"/>
+      <path d="M70 133 Q81 123 100 121" stroke="#fbeec2" stroke-width="2" opacity=".7" fill="none"/>
+      <path d="M77 148 Q122 160 167 146 M83 156 Q122 166 160 154" stroke="#5d431a" stroke-width="1.8" opacity=".6" fill="none"/>
+      <g filter="url(#cast)">
+        <path d="M104 171 L140 171 L134 184 L110 184 Z" fill="url(#gMetalD)"/>
+        <ellipse cx="122" cy="186" rx="27" ry="6" fill="url(#gMetal)"/>
+      </g>
+      <g filter="url(#rocktex)">
+        <path d="M80 192 L162 190 L176 214 L66 216 Z" fill="url(#gRockA)"/>
+        <path d="M80 192 L162 190 L156 198 L88 200 Z" fill="url(#gRockLit)"/>
+      </g>
+      <ellipse cx="124" cy="228" rx="68" ry="7" fill="#e0a94c" opacity=".18" filter="url(#soft10)"/>
+    </svg>
+    <span class="tag">For Gujarati readers · ગુજરાતી</span>
+    <h3>લોકો શું કહેશે?</h3>
+    <p>On the question that quietly governs lives.</p>
+  </div>
+
+</div>
+
+<!-- ============ CTA : limestone hammerhead & the golden nail ============ -->
+<section class="cta" id="contact">
+  <p class="eyebrow reveal">Available now</p>
+  <h2 class="serif-head gold-grad reveal">Let's build.</h2>
+  <p class="sub reveal">For owners planning their next capital program.</p>
+  <div class="cta-btns reveal">
+    <a class="btn" id="emailBtn" href="mailto:sonanidenish94@gmail.com">Email Denish</a>
+    <a class="btn-ghost" href="https://www.linkedin.com/in/sonani-denish" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </div>
+
+  <svg class="cta-art reveal" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A limestone hammerhead beside a polished gold nail driven into a pale stone slab, casting a long hard shadow">
+    <ellipse cx="450" cy="220" rx="330" ry="150" fill="url(#halo)" opacity=".7"/>
+
+    <!-- pale limestone slab -->
+    <g opacity=".96">
+      <path d="M118 296 L784 286 L826 330 L84 342 Z" fill="url(#gPaleTop)"/>
+      <path d="M84 342 L826 330 L830 372 L80 384 Z" fill="url(#gPaleSide)"/>
+    </g>
+    <g filter="url(#rocktex)" opacity=".45">
+      <path d="M118 296 L784 286 L826 330 L84 342 Z" fill="#b7ab8f"/>
+    </g>
+    <!-- hard light wash from upper-left -->
+    <path d="M118 296 L470 290 L440 336 L92 340 Z" fill="#fff" opacity=".10"/>
+    <path d="M118 296 L784 286" stroke="#efe6cf" stroke-width="1.6" opacity=".8"/>
+    <rect x="60" y="346" width="800" height="74" fill="url(#fadeB)"/>
+
+    <!-- limestone hammerhead, etched with measurement lines -->
+    <g>
+      <!-- shadow -->
+      <path d="M338 316 L470 312 L458 326 L336 329 Z" fill="#000" opacity=".38"/>
+      <!-- top face -->
+      <path d="M198 258 L330 252 L352 266 L222 273 Z" fill="url(#gPaleTop)"/>
+      <!-- front face -->
+      <path d="M198 258 L330 252 L334 306 L204 312 Z" fill="#b3a789"/>
+      <path d="M198 258 L330 252 L334 306 L204 312 Z" fill="url(#gPaleSide)" opacity=".55"/>
+      <!-- side face -->
+      <path d="M330 252 L352 266 L356 318 L334 306 Z" fill="#6e6350"/>
+      <!-- eye hole -->
+      <ellipse cx="272" cy="263" rx="14" ry="5" fill="#3f3a2d"/>
+      <ellipse cx="272" cy="262" rx="14" ry="5" fill="none" stroke="#efe6cf" stroke-width="1" opacity=".6"/>
+      <!-- etched measurement lines -->
+      <g stroke="#57503f" stroke-width="1.1" opacity=".85">
+        <path d="M212 286 L326 281"/>
+        <path d="M216 279 L216 293 M232 278 L232 288 M248 277 L248 292 M264 277 L264 287 M280 276 L280 291 M296 275 L296 286 M312 275 L312 290"/>
+      </g>
+      <path d="M198 258 L330 252" stroke="#f4ecd8" stroke-width="1.6" opacity=".9"/>
+      <g filter="url(#rocktex)" opacity=".4">
+        <path d="M198 258 L330 252 L334 306 L204 312 Z" fill="#a99d82"/>
+      </g>
+    </g>
+
+    <!-- the golden nail, driven in -->
+    <g>
+      <!-- long razor shadow -->
+      <path d="M562 305 L804 315 L798 324 L562 313 Z" fill="#000" opacity=".5"/>
+      <!-- entry cracks -->
+      <path d="M548 306 L534 312 M576 304 L590 309" stroke="#6e6350" stroke-width="1.4" opacity=".8"/>
+      <!-- shaft -->
+      <g filter="url(#cast)">
+        <path d="M553 190 L571 190 L566 306 L558 306 Z" fill="url(#gMetal)"/>
+        <ellipse cx="562" cy="186" rx="24" ry="8" fill="url(#gMetalD)"/>
+        <ellipse cx="562" cy="182" rx="24" ry="8" fill="url(#gDome)"/>
+      </g>
+      <!-- glint -->
+      <path d="M557 196 L556 296" stroke="#fff6d8" stroke-width="1.8" opacity=".85" class="breathe"/>
+      <path d="M562 168 L562 158 M550 172 L543 165 M574 172 L581 165" stroke="#fff6d8" stroke-width="1.6" stroke-linecap="round" class="npulse"/>
+      <ellipse cx="562" cy="306" rx="16" ry="3.4" fill="#57503f" opacity=".7"/>
+    </g>
+
+    <!-- dust -->
+    <g fill="#f0d48a">
+      <circle class="mote" cx="420" cy="220" r="1.6"/>
+      <circle class="mote m3" cx="620" cy="200" r="1.4"/>
+    </g>
+  </svg>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footnotes reveal">
+      <p>1&nbsp;&nbsp;Ph.D. in Management, Leadership specialization, Campbellsville University. &nbsp;&nbsp;2&nbsp;&nbsp;Across career engagements, including 30+ at Artaic Group.</p>
+      <p>Senior Project Manager &amp; AI Implementation Lead, Artaic Group — Central Texas. Views are his own.</p>
+    </div>
+    <div class="footer-row">
+      <span>© 2026 Denish Sonani · Built to last.</span>
+      <span>
+        <a href="https://www.linkedin.com/in/sonani-denish" target="_blank" rel="noopener" style="margin-right:26px">LinkedIn</a>
+        <a href="mailto:sonanidenish94@gmail.com">sonanidenish94@gmail.com</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- scroll reveal ---------- */
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.14 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- gentle parallax on hero art ---------- */
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!reduced){
+  const plx = [...document.querySelectorAll('[data-plx]')];
+  addEventListener('scroll', () => {
+    requestAnimationFrame(() => {
+      plx.forEach(el => {
+        el.style.translate = `0 ${scrollY * parseFloat(el.dataset.plx)}px`;
+      });
+    });
+  }, { passive:true });
+}
+
+/* ---------- sound design (synthesized, opt-in) ---------- */
+let AC = null, master = null, ambient = null, chimeTimer = null, soundOn = false;
+const btn = document.getElementById('soundBtn');
+
+function ensureAudio(){
+  if (AC) return;
+  AC = new (window.AudioContext || window.webkitAudioContext)();
+  master = AC.createGain();
+  master.gain.value = 0;
+  master.connect(AC.destination);
+}
+function startAmbient(){
+  ambient = [];
+  [[82.4,.016],[123.5,.011],[164.8,.006]].forEach(([f,g])=>{
+    const o = AC.createOscillator(), og = AC.createGain();
+    o.type = 'sine'; o.frequency.value = f;
+    og.gain.value = g;
+    const lfo = AC.createOscillator(), lg = AC.createGain();
+    lfo.frequency.value = .05 + Math.random()*.06; lg.gain.value = g*.5;
+    lfo.connect(lg); lg.connect(og.gain);
+    o.connect(og); og.connect(master);
+    o.start(); lfo.start();
+    ambient.push(o, lfo);
+  });
+  const notes = [523.25, 659.25, 783.99, 987.77];
+  const chime = () => {
+    if (!soundOn) return;
+    const f = notes[Math.floor(Math.random()*notes.length)];
+    [f, f*2.001].forEach((fr,i) => {
+      const o = AC.createOscillator(), g = AC.createGain();
+      o.type = 'sine'; o.frequency.value = fr;
+      g.gain.setValueAtTime(0, AC.currentTime);
+      g.gain.linearRampToValueAtTime(i ? .01 : .028, AC.currentTime + .04);
+      g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + 3.2);
+      o.connect(g); g.connect(master);
+      o.start(); o.stop(AC.currentTime + 3.4);
+    });
+    chimeTimer = setTimeout(chime, 7000 + Math.random()*8000);
+  };
+  chimeTimer = setTimeout(chime, 2500);
+}
+function stopAmbient(){
+  clearTimeout(chimeTimer);
+  if (ambient){ ambient.forEach(n => { try{ n.stop(); }catch(e){} }); ambient = null; }
+}
+function tick(){
+  if (!soundOn || !AC) return;
+  const o = AC.createOscillator(), g = AC.createGain();
+  o.type = 'sine'; o.frequency.value = 1318;
+  g.gain.setValueAtTime(.04, AC.currentTime);
+  g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + .07);
+  o.connect(g); g.connect(master);
+  o.start(); o.stop(AC.currentTime + .09);
+}
+function tink(){
+  if (!soundOn || !AC) return;
+  [2093, 3135, 5274].forEach((f,i) => {
+    const o = AC.createOscillator(), g = AC.createGain();
+    o.type = i ? 'sine' : 'triangle'; o.frequency.value = f;
+    g.gain.setValueAtTime(.05/(i+1), AC.currentTime);
+    g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + .22);
+    o.connect(g); g.connect(master);
+    o.start(); o.stop(AC.currentTime + .25);
+  });
+}
+btn.addEventListener('click', () => {
+  ensureAudio();
+  if (AC.state === 'suspended') AC.resume();
+  soundOn = !soundOn;
+  btn.classList.toggle('on', soundOn);
+  btn.setAttribute('aria-pressed', soundOn);
+  if (soundOn){
+    startAmbient();
+    master.gain.cancelScheduledValues(AC.currentTime);
+    master.gain.linearRampToValueAtTime(1, AC.currentTime + 1.2);
+  } else {
+    master.gain.cancelScheduledValues(AC.currentTime);
+    master.gain.linearRampToValueAtTime(0, AC.currentTime + .5);
+    setTimeout(stopAmbient, 600);
+  }
+});
+document.querySelectorAll('.btn, .btn-ghost').forEach(el => {
+  el.addEventListener('mouseenter', tick);
+});
+document.getElementById('emailBtn').addEventListener('click', tink);
+</script>
+</body>
+</html>
